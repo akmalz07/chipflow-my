@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ChipFlow MY — US–China Tariff War &amp; Malaysia Semiconductor Analytics</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="chip-glow chip-glow-1"></div>
+  <div class="chip-glow chip-glow-2"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="wafer-logo" aria-hidden="true">
+        <svg viewBox="0 0 36 36" width="34" height="34">
+          <rect x="9" y="9" width="18" height="18" rx="3" fill="rgba(56,189,248,0.18)" stroke="#38bdf8" stroke-width="2"/>
+          <rect x="14" y="14" width="8" height="8" rx="1.5" fill="#a78bfa"/>
+          <g stroke="#34d399" stroke-width="1.8" stroke-linecap="round">
+            <line x1="13" y1="4" x2="13" y2="8"/><line x1="23" y1="4" x2="23" y2="8"/>
+            <line x1="13" y1="28" x2="13" y2="32"/><line x1="23" y1="28" x2="23" y2="32"/>
+            <line x1="4" y1="13" x2="8" y2="13"/><line x1="4" y1="23" x2="8" y2="23"/>
+            <line x1="28" y1="13" x2="32" y2="13"/><line x1="28" y1="23" x2="32" y2="23"/>
+          </g>
+        </svg>
+      </div>
+      <div>
+        <h1>ChipFlow MY 🇲🇾</h1>
+        <p class="brand-sub">US–China Tariff War, "China+1" FDI &amp; Malaysia Semiconductor Supply Chain BI</p>
+      </div>
+    </div>
+
+    <nav class="nav-tabs" role="tablist" aria-label="Semiconductor analytics modules">
+      <button class="nav-tab active" data-tab="hubs" role="tab" aria-selected="true">
+        <span class="tab-dot cyan"></span>Malaysia Tech Hubs &amp; FDI
+      </button>
+      <button class="nav-tab" data-tab="tariff" role="tab" aria-selected="false">
+        <span class="tab-dot rose"></span>US–China Tariff &amp; China+1 Lab
+      </button>
+      <button class="nav-tab" data-tab="sql" role="tab" aria-selected="false">
+        <span class="tab-dot violet"></span>SQL Workbench &amp; NSS Brief
+      </button>
+    </nav>
+
+    <div class="status-pill">
+      <span class="pulse"></span>
+      <span>~13% Global ATP · ~40% MY Exports</span>
+    </div>
+  </header>
+
+  <main class="studio-main">
+    <!-- ==================== TAB 1: MALAYSIA TECH HUBS & FDI ==================== -->
+    <section id="tab-hubs" class="tab-panel active">
+      <div class="panel-header">
+        <div>
+          <h2>Malaysia Semiconductor Hubs, FDI &amp; E&amp;E Export Analytics (2020–2026)</h2>
+          <p>Track how "China+1" diversification drives record FDI into <strong>Bayan Lepas (Pulau Pinang)</strong>, <strong>Kulim Hi-Tech Park (Kedah)</strong>, <strong>Selangor IC Design</strong>, <strong>Johor AI/JS-SEZ</strong>, and <strong>Kuching</strong>.</p>
+        </div>
+        <div class="toolbar-inline">
+          <label class="control-chip">
+            <span>Snapshot Year</span>
+            <select id="hub-year">
+              <option value="2020">2020</option>
+              <option value="2021">2021</option>
+              <option value="2022">2022</option>
+              <option value="2023">2023</option>
+              <option value="2024">2024</option>
+              <option value="2025">2025</option>
+              <option value="2026" selected>2026</option>
+            </select>
+          </label>
+          <button id="btn-export-chip-csv" class="btn btn-primary">Download Panel CSV</button>
+        </div>
+      </div>
+
+      <div class="kpi-grid-5">
+        <div class="card kpi-card">
+          <span class="kpi-label">Total Hub E&amp;E Exports</span>
+          <span class="kpi-value mono cyan-txt" id="kpi-ee-exp">RM 734.5B</span>
+          <span class="small muted" id="kpi-ee-growth">vs 2020 baseline</span>
+        </div>
+        <div class="card kpi-card">
+          <span class="kpi-label">Annual Approved FDI</span>
+          <span class="kpi-value mono emerald-txt" id="kpi-ee-fdi">RM 170.2B</span>
+          <span class="small muted">MIDA-calibrated tech hubs</span>
+        </div>
+        <div class="card kpi-card">
+          <span class="kpi-label">High-Skill Tech Jobs</span>
+          <span class="kpi-value mono violet-txt" id="kpi-ee-jobs">487,700</span>
+          <span class="small muted">Engineers &amp; fab specialists</span>
+        </div>
+        <div class="card kpi-card">
+          <span class="kpi-label">Weighted US Export Share</span>
+          <span class="kpi-value mono gold-txt" id="kpi-us-share">31.8%</span>
+          <span class="small muted" id="kpi-cn-share">vs China share: 18.4%</span>
+        </div>
+        <div class="card kpi-card">
+          <span class="kpi-label">Avg Chip Engineer Pay</span>
+          <span class="kpi-value mono" id="kpi-eng-pay">RM 5,666</span>
+          <span class="small muted">Top: Selangor RM 6,280</span>
+        </div>
+      </div>
+
+      <div class="grid-2-col">
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h3>7-Year E&amp;E Export Expansion by Malaysia Hub (2020–2026)</h3>
+              <span class="muted small">Stacked RM Billion showing Penang's scale + Kulim &amp; Johor's rapid China+1 surge</span>
+            </div>
+          </div>
+          <canvas id="hub-trend-canvas" width="580" height="340" class="full-canvas"></canvas>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h3>Value-Chain Positioning: OSAT vs. Front-End Wafer &amp; US Exposure</h3>
+              <span class="muted small">Kulim (Kedah) &amp; Kuching lead front-end wafer fabs while Penang anchors global OSAT</span>
+            </div>
+          </div>
+          <canvas id="hub-mix-canvas" width="560" height="340" class="full-canvas"></canvas>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h3>Malaysia Semiconductor Hubs Ledger</h3>
+          <span class="muted small">Sorted by E&amp;E export volume</span>
+        </div>
+        <div class="table-scroll">
+          <table class="data-table mono">
+            <thead>
+              <tr>
+                <th>Tech Hub</th>
+                <th>State</th>
+                <th>Specialization</th>
+                <th>E&amp;E Exports</th>
+                <th>Annual FDI</th>
+                <th>Tech Jobs</th>
+                <th>US Share</th>
+                <th>China Share</th>
+                <th>Avg Eng. Salary</th>
+              </tr>
+            </thead>
+            <tbody id="hub-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: US-CHINA TARIFF & CHINA+1 LAB ==================== -->
+    <section id="tab-tariff" class="tab-panel">
+      <div class="panel-header">
+        <div>
+          <h2>US–China Tariff War &amp; "China+1" Stress-Test Simulator</h2>
+          <p>Quantify Malaysia's <strong>geopolitical tightrope</strong>: wider US tariffs on China redirect orders &amp; FDI into Penang and Kulim—unless direct US semiconductor tariffs or strict transshipment export controls hit Malaysia.</p>
+        </div>
+        <div class="toolbar-inline">
+          <select id="tariff-preset" class="control-select" aria-label="Trade war scenario">
+            <option value="windfall" selected>China+1 Windfall (60% US→CN · 0% US→MY · AI Boom)</option>
+            <option value="baseline">Status Quo 2026 (25% US→CN · 0% US→MY)</option>
+            <option value="universal">Broad US Universal Tariff (60% US→CN · 24% US→MY)</option>
+            <option value="controls">Full Tech Decoupling (60% CN · 25% MY + Strict AI Controls)</option>
+          </select>
+          <button id="btn-rerun-chip-mc" class="btn btn-primary">Re-Run 1,000 Monte Carlo</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="sliders-grid-5">
+          <label class="slider-field">
+            <div class="slider-label"><span>US Tariff on China</span><strong class="mono gold-txt" id="tf-cn-val">60%</strong></div>
+            <input id="tf-cn" type="range" min="0" max="100" step="5" value="60" />
+          </label>
+          <label class="slider-field">
+            <div class="slider-label"><span>US Direct Tariff on MY</span><strong class="mono rose-txt" id="tf-my-val">0%</strong></div>
+            <input id="tf-my" type="range" min="0" max="40" step="2" value="0" />
+          </label>
+          <label class="slider-field">
+            <div class="slider-label"><span>China+1 Capture Rate</span><strong class="mono emerald-txt" id="tf-cap-val">65%</strong></div>
+            <input id="tf-cap" type="range" min="15" max="100" step="5" value="65" />
+          </label>
+          <label class="slider-field">
+            <div class="slider-label"><span>Global AI Chip Cycle</span><strong class="mono cyan-txt" id="tf-ai-val">+15%</strong></div>
+            <input id="tf-ai" type="range" min="-15" max="35" step="5" value="15" />
+          </label>
+          <label class="toggle-box">
+            <input id="tf-ctrl" type="checkbox" />
+            <div>
+              <strong>Strict AI Export Controls</strong>
+              <div class="small muted">Curbs China-linked chip flows</div>
+            </div>
+          </label>
+        </div>
+      </div>
+
+      <div class="kpi-grid-5">
+        <div class="card kpi-card" id="tf-verdict-card">
+          <span class="kpi-label">Strategic Verdict</span>
+          <span class="kpi-value mono emerald-txt" id="tf-verdict">WINDFALL</span>
+          <span class="small muted" id="tf-verdict-sub">Net China+1 beneficiary</span>
+        </div>
+        <div class="card kpi-card">
+          <span class="kpi-label">Projected E&amp;E Exports</span>
+          <span class="kpi-value mono cyan-txt" id="tf-new-exp">RM 852.8B</span>
+          <span class="small muted" id="tf-delta-exp">+RM 118.3B (+16.1%)</span>
+        </div>
+        <div class="card kpi-card">
+          <span class="kpi-label">Projected Annual FDI</span>
+          <span class="kpi-value mono violet-txt" id="tf-new-fdi">RM 218.0B</span>
+          <span class="small muted" id="tf-delta-fdi">+RM 47.8B inflow shift</span>
+        </div>
+        <div class="card kpi-card">
+          <span class="kpi-label">Monte Carlo 5% Downside</span>
+          <span class="kpi-value mono rose-txt" id="tf-mc-p05">RM 713B</span>
+          <span class="small muted">Worst 5% tariff shock</span>
+        </div>
+        <div class="card kpi-card">
+          <span class="kpi-label">Monte Carlo 95% Upside</span>
+          <span class="kpi-value mono emerald-txt" id="tf-mc-p95">RM 865B</span>
+          <span class="small muted">Top 5% China+1 boom</span>
+        </div>
+      </div>
+
+      <div class="grid-2-col">
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h3>Hub-by-Hub Net Export Impact (RM Billion vs. Baseline)</h3>
+              <span class="muted small">Compare how Bayan Lepas, Kulim, Selangor, Johor &amp; Kuching respond to tariff shifts</span>
+            </div>
+          </div>
+          <canvas id="tariff-hub-canvas" width="580" height="340" class="full-canvas"></canvas>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h3>1,000-Run Monte Carlo E&amp;E Export Distribution (RM B)</h3>
+              <span class="muted small">Stochastic uncertainty across US tariff policy, China+1 relocation &amp; AI capex cycles</span>
+            </div>
+            <span class="badge cyan mono" id="chip-mc-badge">Expected: RM 0B</span>
+          </div>
+          <canvas id="tariff-mc-canvas" width="560" height="340" class="full-canvas"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: SQL WORKBENCH & NSS POLICY BRIEF ==================== -->
+    <section id="tab-sql" class="tab-panel">
+      <div class="panel-header">
+        <div>
+          <h2>SQL Semiconductor Workbench &amp; National Semiconductor Strategy (NSS) Brief</h2>
+          <p>Execute production SQL queries against the <code>malaysia_semicon_hubs</code> table (CTEs, <code>LAG()</code>, <code>RANK()</code>, trade-share shifts) and review executive recommendations for Malaysia's RM 25B NSS roadmap.</p>
+        </div>
+        <div class="toolbar-inline">
+          <button id="btn-run-chip-sql" class="btn btn-primary">▶ Run SQL Query</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h3>Pre-Built Data Analyst SQL Queries (Verified in SQLite3)</h3>
+          <span class="mono small muted">Table: malaysia_semicon_hubs</span>
+        </div>
+        <div class="sql-presets" id="chip-sql-presets">
+          <button class="sql-pill active" data-q="q1">Q1: 2026 Malaysia Hubs Leaderboard</button>
+          <button class="sql-pill" data-q="q2">Q2: Cumulative 7-Yr China+1 FDI (GROUP BY)</button>
+          <button class="sql-pill" data-q="q3">Q3: US vs China Export Share Shift (CTE)</button>
+          <button class="sql-pill" data-q="q4">Q4: National E&amp;E YoY Export Growth (LAG)</button>
+          <button class="sql-pill" data-q="q5">Q5: Wafer Fab vs OSAT Value Chain Tier</button>
+          <button class="sql-pill" data-q="q6">Q6: Peak FDI Year per Hub (RANK Window)</button>
+        </div>
+        <textarea id="chip-sql-editor" class="sql-editor mono" rows="6" spellcheck="false"></textarea>
+        <div class="sql-meta mono small muted" id="chip-sql-meta">Returned 5 rows</div>
+        <div class="table-scroll" style="margin-top:10px">
+          <table class="data-table mono" id="chip-sql-table"></table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h3>National Semiconductor Strategy (NSS) — Executive Takeaways</h3>
+          <span class="badge violet">Data Analyst STAR Insights</span>
+        </div>
+        <div class="insights-grid">
+          <div class="insight-item">
+            <h4>1. Penang + Kulim = Twin Northern Silicon Engine</h4>
+            <p><strong>Bayan Lepas (Penang)</strong> anchors OSAT &amp; test equipment (RM 308B exports), while <strong>Kulim Hi-Tech Park (Kedah)</strong> has moved aggressively into <strong>front-end SiC power wafer fabrication</strong> (67% wafer share, RM 38.6B annual FDI).</p>
+          </div>
+          <div class="insight-item">
+            <h4>2. The Tariff Arbitrage Risk (0% vs 24% Direct Tariff)</h4>
+            <p>Malaysia's US export share climbed +6 to +12 percentage points since 2020. Keeping a wide tariff gap vs China yields a <strong>+RM 118B windfall</strong>, but a direct 25% US tariff on Malaysian chips flips the outcome to <strong>−RM 74B downside</strong>.</p>
+          </div>
+          <div class="insight-item">
+            <h4>3. Move Up from OSAT to IC Design &amp; AI Packaging</h4>
+            <p><strong>Selangor IC Design Park</strong> commands the highest engineer salaries (RM 6,280 avg), while <strong>Johor JS-SEZ</strong> is capturing AI data-center capex—diversifying Malaysia beyond low-margin backend assembly.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="studio-footer">
+    <span>ChipFlow MY &middot; Malaysia Semiconductor Supply Chain &amp; US–China Tariff Analytics (Python, SQLite/SQL, Monte Carlo &amp; Interactive BI).</span>
+    <span class="mono">Run tests: python -m unittest discover -s tests -v</span>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

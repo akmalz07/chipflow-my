@@ -1,0 +1,36 @@
+hub,state,year,fdi_rm_bn,ee_exports_rm_bn,high_skill_jobs,us_export_pct,china_export_pct,osat_share_pct,wafer_share_pct,eng_salary_rm,specialization
+Bayan Lepas Tech Hub,Pulau Pinang,2020,14.2,185.0,142000,26.5,24.0,62.0,18.0,4400,OSAT & Equipment
+Bayan Lepas Tech Hub,Pulau Pinang,2021,48.6,214.0,156000,27.8,23.2,60.5,19.5,4650,OSAT & Equipment
+Bayan Lepas Tech Hub,Pulau Pinang,2022,22.4,248.0,168000,29.2,21.5,58.0,21.0,4920,OSAT & Equipment
+Bayan Lepas Tech Hub,Pulau Pinang,2023,60.1,241.0,181000,30.5,20.1,56.5,22.5,5180,OSAT & Equipment
+Bayan Lepas Tech Hub,Pulau Pinang,2024,38.5,264.0,192000,32.0,19.2,55.0,24.0,5450,OSAT & Equipment
+Bayan Lepas Tech Hub,Pulau Pinang,2025,42.8,286.0,204000,33.4,18.4,53.5,25.5,5720,OSAT & Equipment
+Bayan Lepas Tech Hub,Pulau Pinang,2026,46.2,308.0,216000,34.5,17.8,52.0,27.0,5980,OSAT & Equipment
+Kulim Hi-Tech Park,Kedah,2020,6.8,54.0,34000,21.0,27.5,35.0,52.0,3950,SiC Wafer Fab & Power
+Kulim Hi-Tech Park,Kedah,2021,38.4,66.0,41000,22.5,26.0,33.0,55.0,4180,SiC Wafer Fab & Power
+Kulim Hi-Tech Park,Kedah,2022,19.2,79.0,47500,24.0,24.8,31.0,58.0,4420,SiC Wafer Fab & Power
+Kulim Hi-Tech Park,Kedah,2023,28.7,83.0,53000,25.6,23.5,29.5,60.5,4680,SiC Wafer Fab & Power
+Kulim Hi-Tech Park,Kedah,2024,31.4,95.0,59500,27.2,22.0,28.0,63.0,4950,SiC Wafer Fab & Power
+Kulim Hi-Tech Park,Kedah,2025,34.9,108.0,65500,28.5,21.0,26.5,65.0,5220,SiC Wafer Fab & Power
+Kulim Hi-Tech Park,Kedah,2026,38.6,121.0,72000,29.8,20.2,25.0,67.0,5490,SiC Wafer Fab & Power
+Selangor IC Design Hub,Selangor,2020,8.4,78.0,58000,22.0,22.0,48.0,15.0,4600,IC Design & Packaging
+Selangor IC Design Hub,Selangor,2021,11.2,89.0,62500,23.2,21.4,45.0,16.5,4820,IC Design & Packaging
+Selangor IC Design Hub,Selangor,2022,13.6,102.0,67000,24.5,20.5,42.0,18.0,5080,IC Design & Packaging
+Selangor IC Design Hub,Selangor,2023,16.8,105.0,72000,25.8,19.6,39.0,19.5,5360,IC Design & Packaging
+Selangor IC Design Hub,Selangor,2024,21.5,118.0,78500,27.0,18.8,36.0,21.0,5680,IC Design & Packaging
+Selangor IC Design Hub,Selangor,2025,24.8,131.0,85000,28.4,18.0,34.0,22.5,5980,IC Design & Packaging
+Selangor IC Design Hub,Selangor,2026,28.2,144.0,91500,29.5,17.4,32.0,24.0,6280,IC Design & Packaging
+Johor AI & JS-SEZ Hub,Johor,2020,5.2,49.0,39000,19.5,25.0,58.0,12.0,3850,AI Data Centers & EMS
+Johor AI & JS-SEZ Hub,Johor,2021,8.1,56.0,43000,21.0,24.2,55.0,13.0,4050,AI Data Centers & EMS
+Johor AI & JS-SEZ Hub,Johor,2022,18.5,67.0,49000,23.0,22.8,51.0,14.5,4320,AI Data Centers & EMS
+Johor AI & JS-SEZ Hub,Johor,2023,24.9,72.0,56000,25.5,21.2,47.0,16.0,4620,AI Data Centers & EMS
+Johor AI & JS-SEZ Hub,Johor,2024,33.6,86.0,64500,28.0,19.5,43.0,18.0,4950,AI Data Centers & EMS
+Johor AI & JS-SEZ Hub,Johor,2025,39.4,101.0,73000,30.2,18.2,40.0,19.5,5280,AI Data Centers & EMS
+Johor AI & JS-SEZ Hub,Johor,2026,44.8,116.0,82000,32.0,17.2,37.0,21.0,5620,AI Data Centers & EMS
+Kuching Wafer & Power,Sarawak,2020,2.4,19.0,12500,18.0,29.0,25.0,62.0,3600,Analog Foundry & Solar
+Kuching Wafer & Power,Sarawak,2021,3.5,22.5,14000,19.2,28.0,24.0,64.0,3780,Analog Foundry & Solar
+Kuching Wafer & Power,Sarawak,2022,5.1,26.8,16000,20.5,26.8,23.0,66.0,3980,Analog Foundry & Solar
+Kuching Wafer & Power,Sarawak,2023,6.8,29.2,18200,22.0,25.5,22.0,68.0,4200,Analog Foundry & Solar
+Kuching Wafer & Power,Sarawak,2024,8.9,34.5,20800,23.5,24.2,21.0,70.0,4450,Analog Foundry & Solar
+Kuching Wafer & Power,Sarawak,2025,10.6,39.8,23400,24.8,23.2,20.0,72.0,4700,Analog Foundry & Solar
+Kuching Wafer & Power,Sarawak,2026,12.4,45.5,26200,26.0,22.4,19.0,74.0,4960,Analog Foundry & Solar
